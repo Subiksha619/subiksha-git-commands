@@ -1,0 +1,26 @@
+    1  git--version
+    2  git --version
+    3  git --version
+    4  mkdir myproject
+    5  cd myproject
+    6  git init
+    7  touch index.html text.txt script.py
+    8  git status
+    9  git config --global user.name "Subiksha"
+   10  git config --global user.email "ssubiksha643@gmail.com"
+   11  git config --list
+   12  git add.
+   13  git add .
+   14  git status
+   15  git commit -m "First commit - added HTML, text and Python files"
+   16  git status 
+   17  git log --oneline
+   18  git branch new-feature
+   19  git checkout new-feature
+   20  git branch
+   21  git checkout master
+   22  git branch -d new-feature
+   23  pwd
+   24  explorer .
+   25  history
+   26  history > git_commands.txt
